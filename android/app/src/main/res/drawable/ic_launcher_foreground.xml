@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Передній план іконки: жовтий сигнальний трикутник на темно-синьому тлі -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFD500"
+        android:pathData="M54,30 L78,74 L30,74 Z" />
+    <path
+        android:fillColor="#FF14213D"
+        android:pathData="M51.5,44h5v16h-5z M51.5,63h5v5h-5z" />
+</vector>

@@ -1,0 +1,10 @@
+# Скопіюйте потрібні рядки у local.properties (Android Studio створює його сам, у Git він не потрапляє).
+# sdk.dir прописує Android Studio автоматично.
+
+# Адреса backend:
+#   емулятор -> http://10.0.2.2:8000/
+#   телефон  -> http://<IP ноутбука в тій самій Wi-Fi>:8000/
+api.baseUrl=http://10.0.2.2:8000/
+
+# true -> застосунок працює на FakeAlertsRepository без backend (демо/офлайн)
+api.useFake=false

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AlertMap" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#FF14213D</item>
+        <item name="android:windowBackground">#FFF4F5F7</item>
+    </style>
+    <color name="launcher_bg">#FF14213D</color>
+</resources>

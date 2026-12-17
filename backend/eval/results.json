@@ -1,0 +1,314 @@
+{
+ "v1": {
+  "baseline": [
+   {
+    "id": "B1",
+    "title": "Тиша по всій країні",
+    "kind": "baseline",
+    "expected": "low",
+    "actual": "low",
+    "score": 0.1,
+    "ok": true,
+    "ms": 15.8
+   },
+   {
+    "id": "B2",
+    "title": "Тривога лише в обраній області",
+    "kind": "baseline",
+    "expected": "high",
+    "actual": "high",
+    "score": 0.798,
+    "ok": true,
+    "ms": 3.3
+   },
+   {
+    "id": "B3",
+    "title": "Масова тривога, обрана область без тривоги",
+    "kind": "baseline",
+    "expected": "low",
+    "actual": "low",
+    "score": 0.291,
+    "ok": true,
+    "ms": 2.9
+   },
+   {
+    "id": "B4",
+    "title": "Прифронтова область під тривогою + сусіди",
+    "kind": "baseline",
+    "expected": "high",
+    "actual": "high",
+    "score": 0.833,
+    "ok": true,
+    "ms": 2.6
+   },
+   {
+    "id": "B5",
+    "title": "Тривога лише на сході, запит для заходу",
+    "kind": "baseline",
+    "expected": "low",
+    "actual": "low",
+    "score": 0.114,
+    "ok": true,
+    "ms": 3.4
+   }
+  ],
+  "new": [
+   {
+    "id": "N1",
+    "title": "Сусіди під тривогою, у місті Київ ще ні",
+    "kind": "typical",
+    "expected": "high",
+    "actual": "low",
+    "score": 0.107,
+    "ok": false,
+    "ms": 2.8
+   },
+   {
+    "id": "N2",
+    "title": "Половина сусідів під тривогою вдень",
+    "kind": "typical",
+    "expected": "medium",
+    "actual": "low",
+    "score": 0.122,
+    "ok": false,
+    "ms": 2.7
+   },
+   {
+    "id": "N3",
+    "title": "Всі сусіди під тривогою вночі",
+    "kind": "typical",
+    "expected": "high",
+    "actual": "low",
+    "score": 0.131,
+    "ok": false,
+    "ms": 2.7
+   },
+   {
+    "id": "N4",
+    "title": "Тиша вночі",
+    "kind": "typical",
+    "expected": "low",
+    "actual": "low",
+    "score": 0.1,
+    "ok": true,
+    "ms": 3.6
+   },
+   {
+    "id": "N5",
+    "title": "Тривала тривога в області (2.5 год)",
+    "kind": "typical",
+    "expected": "high",
+    "actual": "high",
+    "score": 0.798,
+    "ok": true,
+    "ms": 3.0
+   },
+   {
+    "id": "N6",
+    "title": "Один далекий сусід під тривогою",
+    "kind": "typical",
+    "expected": "low",
+    "actual": "low",
+    "score": 0.107,
+    "ok": true,
+    "ms": 5.4
+   },
+   {
+    "id": "E1",
+    "title": "Дані застарілі на 30 хв",
+    "kind": "boundary",
+    "expected": "unknown",
+    "actual": "high",
+    "score": 0.798,
+    "ok": false,
+    "ms": 2.9
+   },
+   {
+    "id": "E2",
+    "title": "Часткова тривога (лише район) в області",
+    "kind": "boundary",
+    "expected": "medium",
+    "actual": "medium",
+    "score": 0.408,
+    "ok": true,
+    "ms": 3.2
+   },
+   {
+    "id": "I1",
+    "title": "Неіснуючий регіон UA-99",
+    "kind": "invalid",
+    "expected": "HTTP 404",
+    "actual": "HTTP 404",
+    "score": null,
+    "ok": true,
+    "ms": 2.4
+   },
+   {
+    "id": "I2",
+    "title": "Назва замість коду ('Київ')",
+    "kind": "invalid",
+    "expected": "HTTP 422",
+    "actual": "HTTP 422",
+    "score": null,
+    "ok": true,
+    "ms": 2.7
+   }
+  ]
+ },
+ "v2": {
+  "baseline": [
+   {
+    "id": "B1",
+    "title": "Тиша по всій країні",
+    "kind": "baseline",
+    "expected": "low",
+    "actual": "low",
+    "score": 0.063,
+    "ok": true,
+    "ms": 2.9
+   },
+   {
+    "id": "B2",
+    "title": "Тривога лише в обраній області",
+    "kind": "baseline",
+    "expected": "high",
+    "actual": "high",
+    "score": 0.831,
+    "ok": true,
+    "ms": 4.9
+   },
+   {
+    "id": "B3",
+    "title": "Масова тривога, обрана область без тривоги",
+    "kind": "baseline",
+    "expected": "low",
+    "actual": "low",
+    "score": 0.114,
+    "ok": true,
+    "ms": 3.1
+   },
+   {
+    "id": "B4",
+    "title": "Прифронтова область під тривогою + сусіди",
+    "kind": "baseline",
+    "expected": "high",
+    "actual": "high",
+    "score": 0.991,
+    "ok": true,
+    "ms": 2.8
+   },
+   {
+    "id": "B5",
+    "title": "Тривога лише на сході, запит для заходу",
+    "kind": "baseline",
+    "expected": "low",
+    "actual": "low",
+    "score": 0.068,
+    "ok": true,
+    "ms": 2.6
+   }
+  ],
+  "new": [
+   {
+    "id": "N1",
+    "title": "Сусіди під тривогою, у місті Київ ще ні",
+    "kind": "typical",
+    "expected": "high",
+    "actual": "high",
+    "score": 0.939,
+    "ok": true,
+    "ms": 2.6
+   },
+   {
+    "id": "N2",
+    "title": "Половина сусідів під тривогою вдень",
+    "kind": "typical",
+    "expected": "medium",
+    "actual": "medium",
+    "score": 0.371,
+    "ok": true,
+    "ms": 2.7
+   },
+   {
+    "id": "N3",
+    "title": "Всі сусіди під тривогою вночі",
+    "kind": "typical",
+    "expected": "high",
+    "actual": "high",
+    "score": 0.946,
+    "ok": true,
+    "ms": 2.8
+   },
+   {
+    "id": "N4",
+    "title": "Тиша вночі",
+    "kind": "typical",
+    "expected": "low",
+    "actual": "low",
+    "score": 0.109,
+    "ok": true,
+    "ms": 2.8
+   },
+   {
+    "id": "N5",
+    "title": "Тривала тривога в області (2.5 год)",
+    "kind": "typical",
+    "expected": "high",
+    "actual": "high",
+    "score": 0.876,
+    "ok": true,
+    "ms": 3.0
+   },
+   {
+    "id": "N6",
+    "title": "Один далекий сусід під тривогою",
+    "kind": "typical",
+    "expected": "low",
+    "actual": "low",
+    "score": 0.154,
+    "ok": true,
+    "ms": 3.5
+   },
+   {
+    "id": "E1",
+    "title": "Дані застарілі на 30 хв",
+    "kind": "boundary",
+    "expected": "unknown",
+    "actual": "unknown",
+    "score": null,
+    "ok": true,
+    "ms": 3.0
+   },
+   {
+    "id": "E2",
+    "title": "Часткова тривога (лише район) в області",
+    "kind": "boundary",
+    "expected": "medium",
+    "actual": "medium",
+    "score": 0.373,
+    "ok": true,
+    "ms": 2.7
+   },
+   {
+    "id": "I1",
+    "title": "Неіснуючий регіон UA-99",
+    "kind": "invalid",
+    "expected": "HTTP 404",
+    "actual": "HTTP 404",
+    "score": null,
+    "ok": true,
+    "ms": 2.6
+   },
+   {
+    "id": "I2",
+    "title": "Назва замість коду ('Київ')",
+    "kind": "invalid",
+    "expected": "HTTP 422",
+    "actual": "HTTP 422",
+    "score": null,
+    "ok": true,
+    "ms": 10.7
+   }
+  ]
+ }
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Мапа тривог</string>
+    <string name="channel_alerts_name">Повітряні тривоги</string>
+    <string name="channel_alerts_desc">Початок і відбій тривоги у вашому регіоні (звук «ракета»)</string>
+</resources>

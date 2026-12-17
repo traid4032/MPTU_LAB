@@ -1,0 +1,22 @@
+{
+  "description": "Контрольний набір для AI-оцінки ризику. expected — експертна мітка автора (не реальна статистика атак). hour_kyiv — година за Києвом. age_min — вік даних у хвилинах.",
+  "baseline": [
+    {"id": "B1", "title": "Тиша по всій країні", "region": "UA-46", "active": [], "hour_kyiv": 14, "since_min": 0, "age_min": 0, "expected": "low"},
+    {"id": "B2", "title": "Тривога лише в обраній області", "region": "UA-32", "active": ["UA-32"], "hour_kyiv": 14, "since_min": 20, "age_min": 0, "expected": "high"},
+    {"id": "B3", "title": "Масова тривога, обрана область без тривоги", "region": "UA-21", "active": ["UA-14","UA-09","UA-63","UA-23","UA-65","UA-59","UA-12","UA-53","UA-74","UA-32","UA-30","UA-71","UA-35","UA-48","UA-51","UA-05","UA-18"], "hour_kyiv": 14, "since_min": 0, "age_min": 0, "expected": "low"},
+    {"id": "B4", "title": "Прифронтова область під тривогою + сусіди", "region": "UA-63", "active": ["UA-63","UA-59","UA-14","UA-09"], "hour_kyiv": 15, "since_min": 60, "age_min": 0, "expected": "high"},
+    {"id": "B5", "title": "Тривога лише на сході, запит для заходу", "region": "UA-07", "active": ["UA-14","UA-09"], "hour_kyiv": 11, "since_min": 0, "age_min": 0, "expected": "low"}
+  ],
+  "new": [
+    {"id": "N1", "kind": "typical", "title": "Сусіди під тривогою, у місті Київ ще ні", "region": "UA-30", "active": ["UA-32"], "hour_kyiv": 2, "since_min": 0, "age_min": 0, "expected": "high"},
+    {"id": "N2", "kind": "typical", "title": "Половина сусідів під тривогою вдень", "region": "UA-53", "active": ["UA-63","UA-59","UA-12"], "hour_kyiv": 13, "since_min": 0, "age_min": 0, "expected": "medium"},
+    {"id": "N3", "kind": "typical", "title": "Всі сусіди під тривогою вночі", "region": "UA-71", "active": ["UA-05","UA-32","UA-35","UA-53"], "hour_kyiv": 3, "since_min": 0, "age_min": 0, "expected": "high"},
+    {"id": "N4", "kind": "typical", "title": "Тиша вночі", "region": "UA-61", "active": [], "hour_kyiv": 1, "since_min": 0, "age_min": 0, "expected": "low"},
+    {"id": "N5", "kind": "typical", "title": "Тривала тривога в області (2.5 год)", "region": "UA-12", "active": ["UA-12"], "hour_kyiv": 16, "since_min": 150, "age_min": 0, "expected": "high"},
+    {"id": "N6", "kind": "typical", "title": "Один далекий сусід під тривогою", "region": "UA-46", "active": ["UA-56"], "hour_kyiv": 10, "since_min": 0, "age_min": 0, "expected": "low"},
+    {"id": "E1", "kind": "boundary", "title": "Дані застарілі на 30 хв", "region": "UA-32", "active": ["UA-32"], "hour_kyiv": 14, "since_min": 10, "age_min": 30, "expected": "unknown"},
+    {"id": "E2", "kind": "boundary", "title": "Часткова тривога (лише район) в області", "region": "UA-12", "partial": ["UA-12"], "active": [], "hour_kyiv": 14, "since_min": 15, "age_min": 0, "expected": "medium"},
+    {"id": "I1", "kind": "invalid", "title": "Неіснуючий регіон UA-99", "region": "UA-99", "active": [], "hour_kyiv": 14, "since_min": 0, "age_min": 0, "expected": "HTTP 404"},
+    {"id": "I2", "kind": "invalid", "title": "Назва замість коду ('Київ')", "region": "Київ", "active": [], "hour_kyiv": 14, "since_min": 0, "age_min": 0, "expected": "HTTP 422"}
+  ]
+}
